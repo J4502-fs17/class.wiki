@@ -2,7 +2,7 @@
 This will be the easiest 10 points of the semester. Slack, Github and Atom are industry tools that we will be using in this course.
 
 ### Due Date
-This will be due by 5 p.m. on Friday, Jan. 20. If you get stuck at any part, please reach out.
+This will be due by 5 p.m. on Friday, Aug. 25. If you get stuck at any part, please reach out.
 
 ### Points possible
 
