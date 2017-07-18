@@ -40,37 +40,37 @@ We'll be using Slack to facilitate communication about the class, but important 
 |Week|Class Dates|Topic|Due|
 |---|---|---|---|
 |1|Aug. 21/22|Intro to course, review syllabus and go over course expectations.||
-|1|Aug. 23/24|tba|[Join Slack and Github](https://github.com/j4502-ss17/class/wiki/Assignment-%231:-Join-Slack-and-Github)|
+|1|Aug. 23/24|tba|[Join Slack and Github](https://github.com/j4502-fs17/class/wiki/Assignment-%231:-Join-Slack-and-Github)|
 |2|Aug. 28/29|Introduction to HTML||
-|2|Aug. 30/31|Github and Atom; build your first website|[First site](https://github.com/j4502-ss17/class/wiki/Assignment-%232:-Build-Your-First-Website)|
+|2|Aug. 30/31|Github and Atom; build your first website|[First site](https://github.com/j4502-fs17/class/wiki/Assignment-%232:-Build-Your-First-Website)|
 |3|Sept. 5/6/7|Intro to CSS; Introduce semester project options||
-|3|XXXXXX|CSS|[Styled site](https://github.com/j4502-ss17/class/wiki/Assignment-%233:-Your-first-styled-website); [Meet with group](https://github.com/j4502-ss17/class/wiki/Assignment-%234:-Meet-with-group,-create-channel)|
+|3|XXXXXX|CSS|[Styled site](https://github.com/j4502-fs17/class/wiki/Assignment-%233:-Your-first-styled-website); [Meet with group](https://github.com/j4502-fs17/class/wiki/Assignment-%234:-Meet-with-group,-create-channel)|
 |4|Sept. 11/12|Color and Contrast||
-|4|Sept. 13/14|Typography|[Type and color assignment](https://github.com/j4502-ss17/class/wiki/Assignment-%235:-Type-and-color)|
+|4|Sept. 13/14|Typography|[Type and color assignment](https://github.com/j4502-fs17/class/wiki/Assignment-%235:-Type-and-color)|
 |5|Sept. 18/19|Usability and Accessibility||
-|5|Sept. 20/21|Usability and Accessibility|[Usability study](https://github.com/j4502-ss17/class/wiki/Assignment-%236:-Usability-Study)|
+|5|Sept. 20/21|Usability and Accessibility|[Usability study](https://github.com/j4502-fs17/class/wiki/Assignment-%236:-Usability-Study)|
 |6|Sept. 25/26|HTML5||
-|6|Sept. 27/28|Mobile Considerations|[Creative Brief](https://github.com/j4502-ss17/class/wiki/Assignment-%237:-Creative-Brief-and-Style-Guide)|
+|6|Sept. 27/28|Mobile Considerations|[Creative Brief](https://github.com/j4502-fs17/class/wiki/Assignment-%237:-Creative-Brief-and-Style-Guide)|
 |7|Oct. 2/3|Designing for Crisis||
-|7|Oct. 4/5|Workday for storyboards and mockups|[Storyboards and mockups](https://github.com/j4502-ss17/class/wiki/Assignment-%238:-Storyboards-and-Mockups)|
+|7|Oct. 4/5|Workday for storyboards and mockups|[Storyboards and mockups](https://github.com/j4502-fs17/class/wiki/Assignment-%238:-Storyboards-and-Mockups)|
 |8|Oct. 9/10|Pagination, responsive embedding||
 |8|Oct. 11/12|Browser testing||
 |9|Oct. 16/17|Workday for first drafts||
-|9|Oct. 18/19|Present First Drafts|[First drafts](https://github.com/j4502-ss17/class/wiki/Assignment-%239:-First-Drafts)|
+|9|Oct. 18/19|Present First Drafts|[First drafts](https://github.com/j4502-fs17/class/wiki/Assignment-%239:-First-Drafts)|
 |10|Oct. 23/24|Intro to Flexbox||
-|10|Oct. 25/26|Advanced Flexbox|[Flexbox assignment](https://github.com/j4502-ss17/class/wiki/Assignment-%2310:-Flexbox)|
+|10|Oct. 25/26|Advanced Flexbox|[Flexbox assignment](https://github.com/j4502-fs17/class/wiki/Assignment-%2310:-Flexbox)|
 |11|Oct. 30/31|CSS Grid and CSS media queries||
 |11|Nov. 1/2|Advanced Grid|[Grid](https://github.com/J4502-fs17/class/wiki/Assignment-%2311:-Grid)|
 |12|Nov. 6/7|Javascript||
-|12|Nov. 8/9|jQuery|[Javascript and jQuery assignment](https://github.com/j4502-ss17/class/wiki/Assignment-%2312:-Javascript-and-jQuery)|
+|12|Nov. 8/9|jQuery|[Javascript and jQuery assignment](https://github.com/j4502-fs17/class/wiki/Assignment-%2312:-Javascript-and-jQuery)|
 |13|Nov. 13/14|Work day for second drafts|
-|13|Nov. 15/16|Present second drafts.|[Second drafts](https://github.com/j4502-ss17/class/wiki/Assignment-%2313:-Second-Drafts)|
+|13|Nov. 15/16|Present second drafts.|[Second drafts](https://github.com/j4502-fs17/class/wiki/Assignment-%2313:-Second-Drafts)|
 |XX|Week of Nov. 20|Thanksgiving break. No class|:poultry_leg:||
-|14|Nov. 27/28|Panel of journalists/alums||[Second draft critiques](https://github.com/j4502-ss17/class/wiki/Assignment-%2314:-Second-Draft-Critique)|
-|14|Nov. 29/30|Data, mapping, new tools from Google news|[Data, mapping assignment](https://github.com/j4502-ss17/class/wiki/Assignment-%2315:-Data-and-Mapping)|
+|14|Nov. 27/28|Panel of journalists/alums||[Second draft critiques](https://github.com/j4502-fs17/class/wiki/Assignment-%2314:-Second-Draft-Critique)|
+|14|Nov. 29/30|Data, mapping, new tools from Google news|[Data, mapping assignment](https://github.com/j4502-fs17/class/wiki/Assignment-%2315:-Data-and-Mapping)|
 |15|Dec. 4/5|NO CLASS||
 |15|Dec. 6/7|Evaluations, workday, wrapups||
-|Final|TBA|Final presentations! :heart_eyes_cat: **Attendance at the final is mandatory.**|[Final assignment](https://github.com/j4502-ss17/class/wiki/Final-Project)|
+|Final|TBA|Final presentations! :heart_eyes_cat: **Attendance at the final is mandatory.**|[Final assignment](https://github.com/j4502-fs17/class/wiki/Final-Project)|
 
 ### Milestones and due dates
 
@@ -89,7 +89,7 @@ We'll be using Slack to facilitate communication about the class, but important 
 |Nov. 3|[A11: Grid](https://github.com/J4502-fs17/class/wiki/Assignment-%2311:-Grid)|50|
 |Nov. 10|[A12: Javascript](https://github.com/J4502-fs17/class/wiki/Assignment-%2312:-Javascript-and-jQuery)|20|
 |Nov. 15|[A13: Second Drafts](https://github.com/J4502-fs17/class/wiki/Assignment-%2313:-Second-Drafts)|75|
-|Nov. 20|[A14: Second Draft Critiques](https://github.com/j4502-ss17/class/wiki/Assignment-%2314:-Second-Draft-Critique)|25|
+|Nov. 20|[A14: Second Draft Critiques](https://github.com/j4502-fs17/class/wiki/Assignment-%2314:-Second-Draft-Critique)|25|
 |Dec. 1|[A15: Data and Mapping](https://github.com/J4502-fs17/class/wiki/Assignment-%2315:-Data-and-Mapping)|10|
 |Dec. 11|[A16: Final Project Presentation](https://github.com/J4502-fs17/class/wiki/Final-Project)|250|
 |Dec. 11|[Participation](https://github.com/J4502-fs17/class/wiki/Assignment-%230:-Participation)|100|
