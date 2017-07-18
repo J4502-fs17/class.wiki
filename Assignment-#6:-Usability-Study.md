@@ -6,7 +6,7 @@ Throughout the semester, you'll be developing these skills. Applying this mental
 
 ### Due date
 
-This is due by 5 p.m. Friday, Sept. 22
+This is due by 5 p.m. Friday, Sept. 22. 
 
 ### Points possible
 
