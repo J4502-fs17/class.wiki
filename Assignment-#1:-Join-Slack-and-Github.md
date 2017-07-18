@@ -21,9 +21,9 @@ Be sure to choose a username that won't embarrass you in 5 years. Should you cho
 ### Part 2: Slack
 
 1. Check your student email
-2. Find email invite: "Rob has invited you to join J4502 Slack!"
+2. Find email invite: "Elizabeth or Rob has invited you to join J4502 Slack!"
 3. Make an account [on our Slack channel](https://j4502-ss17.slack.com).
-4. If you have a Mac, I highly recommend [downloading](https://slack.com/apps) their Mac App.
+4. If you have a Mac, I highly recommend [downloading](https://slack.com/apps) their Mac App. If you have a phone, download their phone app. 
 5. Make sure to fill out your first and last name.
 6. Add a profile picture
 7. Introduce yourself on the #funtime channel:
