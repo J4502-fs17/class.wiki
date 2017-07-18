@@ -3,6 +3,7 @@
 #### Meeting Times
 
 Section 1: 2-3:15 p.m. Monday/Wednesday, 110 Lee Hills Hall
+
 Section 2: 12:30-1:45 p.m. Tuesday/Thursday, 45 Walter Williams Hall 
 
 #### Instructors
