@@ -65,7 +65,7 @@ We'll be using Slack to facilitate communication about the class, but important 
 |12|Nov. 8/9|jQuery|[Javascript and jQuery assignment](https://github.com/j4502-ss17/class/wiki/Assignment-%2312:-Javascript-and-jQuery)|
 |13|Nov. 13/14|Work day for second drafts|
 |13|Nov. 15/16|Present second drafts.|[Second drafts](https://github.com/j4502-ss17/class/wiki/Assignment-%2313:-Second-Drafts)|
-|XX|Week of Nov. 20|Thanksgiving break. No class|||
+|XX|Week of Nov. 20|Thanksgiving break. No class|:poultry_leg:||
 |14|Nov. 27/28|Panel of journalists/alums||[Second draft critiques](https://github.com/j4502-ss17/class/wiki/Assignment-%2314:-Second-Draft-Critique)|
 |14|Nov. 29/30|Data, mapping, new tools from Google news|[Data, mapping assignment](https://github.com/j4502-ss17/class/wiki/Assignment-%2315:-Data-and-Mapping)|
 |15|Dec. 4/5|NO CLASS||
