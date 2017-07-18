@@ -77,7 +77,7 @@ We'll be using Slack to facilitate communication about the class, but important 
 
 |--Date--|Assignment Due by 5 p.m. (Central)|Points|
 |--------|--------------------------------------|------|
-|Aug. 25|[A1: Slack and Github]https://github.com/J4502-fs17/class/wiki/Assignment-%231:-Join-Slack-and-Github)|10|
+|Aug. 25|[A1: Slack and Github](https://github.com/J4502-fs17/class/wiki/Assignment-%231:-Join-Slack-and-Github)|10|
 |Sept. 1|[A2: Your first site](https://github.com/J4502-fs17/class/wiki/Assignment-%232:-Build-Your-First-Website)|25|
 |Sept. 8|[A3: Your first styled site](https://github.com/J4502-fs17/class/wiki/Assignment-%233:-Your-first-styled-website)|35|
 |Sept. 10|[A4: Meet with group and create #Group-Channel](https://github.com/J4502-fs17/class/wiki/Assignment-%234:-Meet-with-group,-create-channel)|10|
