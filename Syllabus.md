@@ -9,7 +9,7 @@ Section 2: 12:30-1:45 p.m. Tuesday/Thursday, 45 Walter Williams Hall
 
 **Elizabeth Stephens**
 
-Office: 316 Lee Hills Hall
+Office: 316D Lee Hills Hall
 
 Office phone: 573-882-9951
 
