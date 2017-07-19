@@ -105,6 +105,11 @@ Perfect Paragraph](https://betterwebtype.com/triangle)
 - [The Internet with a Human Face](http://idlewords.com/talks/internet_with_a_human_face.htm)
 - [The Website Obesity Crisis](http://idlewords.com/talks/website_obesity.htm)
 
+## Journalism Games 
+- [ReBuilding Haiti](http://apps.rue89.com/haiti/en/)
+- [Pirate Fishing](https://interactive.aljazeera.com/aje/2014/piratefishingdoc/)
+- [Pirate Fishing Story](http://www.aljazeera.com/programmes/peopleandpower/2012/01/201212554311540797.html)
+
 ## Design Inspiration
 - [WaPo on solar eclipses](https://www.washingtonpost.com/graphics/national/eclipse/?tid=sm_tw&utm_term=.67e36f665299)
 - [A Single Div](http://a.singlediv.com)
