@@ -53,9 +53,9 @@ We'll be using Slack to facilitate communication about the class, but important 
 |6|Sept. 25/26|Mobile Considerations|[Creative Brief](https://github.com/J4502-fs17/class/wiki/Assignment-%236:-Creative-Brief-and-Style-Guide)|
 |6|Sept. 27/28|Designing for Crisis||
 |7|Oct. 2/3|Storyboarding and Planning||
-|7|Oct. 4/5|Workday for storyboards and mockups|[Storyboards and mockups](https://github.com/j4502-fs17/class/wiki/Assignment-%238:-Storyboards-and-Mockups)|
+|7|Oct. 4/5|Workday for storyboards and mockups|[Storyboards and mockups](https://github.com/J4502-fs17/class/wiki/Assignment-%237:-Storyboards-and-Mockups)|
 |8|Oct. 9/10|Usability and Accessibility||
-|8|Oct. 11/12|TBA|[Usability study](https://github.com/j4502-fs17/class/wiki/Assignment-%236:-Usability-Study)|
+|8|Oct. 11/12|TBA|[Usability study](https://github.com/j4502-fs17/class/wiki/Assignment-%238:-Usability-Study)|
 |9|Oct. 16/17|Workday for first drafts||
 |9|Oct. 18/19|Present First Drafts|[First drafts](https://github.com/j4502-fs17/class/wiki/Assignment-%239:-First-Drafts)|
 |10|Oct. 23/24|Intro to Flexbox||
@@ -83,9 +83,8 @@ We'll be using Slack to facilitate communication about the class, but important 
 |Sept. 13/14|[A4: HTML and CSS quiz](https://github.com/J4502-fs17/class/wiki/Assignment-%234:-HTML-and-CSS-quiz)|25|
 |Sept. 20|[A5: Styles, type and color](https://github.com/J4502-fs17/class/wiki/Assignment-%235:-Type-and-color)|50|
 |Sept. 25|[A6: Creative brief and style guide](https://github.com/J4502-fs17/class/wiki/Assignment-%236:-Creative-Brief-and-Style-Guide)|50|
-|Oct. 13|[A7: Usability study](https://github.com/J4502-fs17/class/wiki/Assignment-%237:-Usability-Study)|100|
-
-|Oct. 8|[A8: Storyboards and Mockups](https://github.com/J4502-fs17/class/wiki/Assignment-%238:-Storyboards-and-Mockups)|75|
+|Oct. 5|[A7: Storyboards and Mockups](https://github.com/J4502-fs17/class/wiki/Assignment-%237:-Storyboards-and-Mockups)|75|
+|Oct. 13|[A8: Usability study](https://github.com/J4502-fs17/class/wiki/Assignment-%238:-Usability-Study)|100|
 |Oct. 18|[A9: First Drafts](https://github.com/J4502-fs17/class/wiki/Assignment-%239:-First-Drafts)|75|
 |Oct. 27|[A10: Flexbox](https://github.com/J4502-fs17/class/wiki/Assignment-%2310:-Flexbox) |50|
 |Nov. 3|[A11: Grid](https://github.com/J4502-fs17/class/wiki/Assignment-%2311:-Grid)|50|
