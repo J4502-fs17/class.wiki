@@ -45,12 +45,12 @@ We'll be using Slack to facilitate communication about the class, but important 
 |1|Aug. 22/23/24|Intro to course, review syllabus and go over course expectations and design examples.|[Join Slack and Github](https://github.com/j4502-fs17/class/wiki/Assignment-%231:-Join-Slack-and-Github)|
 |2|Aug. 28/29|Introduction to HTML||
 |2|Aug. 30/31|Github and Atom; build your first website|[First site](https://github.com/j4502-fs17/class/wiki/Assignment-%232:-Build-Your-First-Website)|
-|3|Sept. 5/6|CSS; Introduce semester project options|[Meet with group](https://github.com/j4502-fs17/class/wiki/Assignment-%234:-Meet-with-group,-create-channel)|
+|3|Sept. 5/6|CSS; Introduce semester project options|[Meet with group](https://github.com/J4502-fs17/class/wiki/Assignment-%233:-Meet-with-group,-create-channel)|
 |4|Sept. 11/12|CSS||
-|4|Sept. 13/14|Color and Contrast|[HTML and CSS Quiz](https://github.com/J4502-fs17/class/wiki/Assignment-%233:-HTML-and-CSS-quiz)|
+|4|Sept. 13/14|Color and Contrast|[HTML and CSS Quiz](https://github.com/J4502-fs17/class/wiki/Assignment-%234:-HTML-and-CSS-quiz)|
 |5|Sept. 18/19|Typography|[Type and color assignment](https://github.com/j4502-fs17/class/wiki/Assignment-%235:-Type-and-color)|
 |5|Sept. 20/21| Creative Brief||
-|6|Sept. 25/26|Mobile Considerations|[Creative Brief](https://github.com/j4502-fs17/class/wiki/Assignment-%237:-Creative-Brief-and-Style-Guide)|
+|6|Sept. 25/26|Mobile Considerations|[Creative Brief](https://github.com/J4502-fs17/class/wiki/Assignment-%236:-Creative-Brief-and-Style-Guide)|
 |6|Sept. 27/28|Designing for Crisis||
 |7|Oct. 2/3|Storyboarding and Planning||
 |7|Oct. 4/5|Workday for storyboards and mockups|[Storyboards and mockups](https://github.com/j4502-fs17/class/wiki/Assignment-%238:-Storyboards-and-Mockups)|
@@ -79,11 +79,12 @@ We'll be using Slack to facilitate communication about the class, but important 
 |--------|--------------------------------------|------|
 |Aug. 25|[A1: Slack and Github](https://github.com/J4502-fs17/class/wiki/Assignment-%231:-Join-Slack-and-Github)|10|
 |Sept. 1|[A2: Your first site](https://github.com/J4502-fs17/class/wiki/Assignment-%232:-Build-Your-First-Website)|25|
-|Sept. 13/14|[A3: HTML and CSS quiz](https://github.com/J4502-fs17/class/wiki/Assignment-%233:-HTML-and-CSS-quiz)|25|
-|Sept. 20|[A4: Meet with group and create #Group-Channel](https://github.com/J4502-fs17/class/wiki/Assignment-%234:-Meet-with-group,-create-channel)|10|
+|Sept. 10|[A3: Meet with group, create group channel](https://github.com/J4502-fs17/class/wiki/Assignment-%233:-Meet-with-group,-create-channel)
+|Sept. 13/14|[A4: HTML and CSS quiz](https://github.com/J4502-fs17/class/wiki/Assignment-%234:-HTML-and-CSS-quiz)|25|
 |Sept. 20|[A5: Styles, type and color](https://github.com/J4502-fs17/class/wiki/Assignment-%235:-Type-and-color)|50|
-|Sept. 22|[A6: Usability study](https://github.com/J4502-fs17/class/wiki/Assignment-%236:-Usability-Study)|100|
-|Sept. 25|[A7: Creative brief](https://github.com/J4502-fs17/class/wiki/Assignment-%237:-Creative-Brief-and-Style-Guide)|50|
+|Sept. 25|[A6: Creative brief and style guide](https://github.com/J4502-fs17/class/wiki/Assignment-%236:-Creative-Brief-and-Style-Guide)|50|
+|Oct. 13|[A7: Usability study](https://github.com/J4502-fs17/class/wiki/Assignment-%237:-Usability-Study)|100|
+
 |Oct. 8|[A8: Storyboards and Mockups](https://github.com/J4502-fs17/class/wiki/Assignment-%238:-Storyboards-and-Mockups)|75|
 |Oct. 18|[A9: First Drafts](https://github.com/J4502-fs17/class/wiki/Assignment-%239:-First-Drafts)|75|
 |Oct. 27|[A10: Flexbox](https://github.com/J4502-fs17/class/wiki/Assignment-%2310:-Flexbox) |50|
