@@ -46,8 +46,8 @@ We'll be using Slack to facilitate communication about the class, but important 
 |2|Aug. 28/29|Introduction to HTML||
 |2|Aug. 30/31|Github and Atom; build your first website|[First site](https://github.com/j4502-fs17/class/wiki/Assignment-%232:-Build-Your-First-Website)|
 |3|Sept. 5/6|CSS; Introduce semester project options|[Meet with group](https://github.com/j4502-fs17/class/wiki/Assignment-%234:-Meet-with-group,-create-channel)|
-|4|Sept. 11/12|CSS|[Styled site](https://github.com/j4502-fs17/class/wiki/Assignment-%233:-Your-first-styled-website)|
-|4|Sept. 13/14|Color and Contrast||
+|4|Sept. 11/12|CSS||
+|4|Sept. 13/14|Color and Contrast|[HTML and CSS Quiz](https://github.com/J4502-fs17/class/wiki/Assignment-%233:-HTML-and-CSS-quiz)|
 |5|Sept. 18/19|Typography|[Type and color assignment](https://github.com/j4502-fs17/class/wiki/Assignment-%235:-Type-and-color)|
 |5|Sept. 20/21| Creative Brief||
 |6|Sept. 25/26|Mobile Considerations|[Creative Brief](https://github.com/j4502-fs17/class/wiki/Assignment-%237:-Creative-Brief-and-Style-Guide)|
