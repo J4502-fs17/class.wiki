@@ -111,10 +111,10 @@ We'll be using Slack to facilitate communication about the class, but important 
 **Required**
 - Course tracks on [CodeAcademy](https://www.codecademy.com)
 - [How to Code in HTML5 and CSS3](http://howtocodeinhtml.com)
-- [Don't Make Me Think, Revisited](http://www.amazon.com/Dont-Make-Think-Revisited-Usability/dp/0321965515/ref=sr_1_1?ie=UTF8&qid=1445545539&sr=8-1&keywords=don't+make+me+think+by+krug)
+- [Resilient Web Design](https://resilientwebdesign.com)
 
 #### Attendance
-Attendance is required. You are allowed to miss 2 class periods before it starts affecting your grade. But be warned, we will *not* take time to re-explain course material outside of class (legitimate excuses aside). [You can read more about the attendance/participation requirements here.](https://github.com/J4502-SS16/class/wiki/Assignment-%230:-Participation)
+Attendance is required. You are allowed to miss 2 class periods before it starts affecting your grade. But be warned, we will *not* take time to re-explain course material outside of class (legitimate excuses aside). [You can read more about the attendance/participation requirements here.](https://github.com/J4502-fs16/class/wiki/Assignment-%230:-Participation)
 
 Note: the final is a huge part of your grade. If you do well on the assignments leading up to it, you will most likely do well in this course.
 
