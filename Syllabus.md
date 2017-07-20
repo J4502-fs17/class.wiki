@@ -38,17 +38,18 @@ We'll be using Slack to facilitate communication about the class, but important 
 
 ### Course schedule
 
+**Note: Due to the solar eclipse, we will not hold class Monday, Aug. 21 (Rob's section). To get us back on schedule, Elizabeth's class will not meet on Thursday, Sept. 7; at that point we'll be teaching the same thing Monday-Tuesday and Wednesday-Thursday. 
+
 |Week|Class Dates|Topic|Due|
 |---|---|---|---|
-|1|Aug. 21/22|Intro to course, review syllabus and go over course expectations.||
-|1|Aug. 23/24|tba|[Join Slack and Github](https://github.com/j4502-fs17/class/wiki/Assignment-%231:-Join-Slack-and-Github)|
+|1|Aug. 22/23/24|Intro to course, review syllabus and go over course expectations and design examples.|[Join Slack and Github](https://github.com/j4502-fs17/class/wiki/Assignment-%231:-Join-Slack-and-Github)|
 |2|Aug. 28/29|Introduction to HTML||
 |2|Aug. 30/31|Github and Atom; build your first website|[First site](https://github.com/j4502-fs17/class/wiki/Assignment-%232:-Build-Your-First-Website)|
-|3|Sept. 5/6/7|Intro to CSS; Introduce semester project options||
-|3|XXXXXX|CSS|[Styled site](https://github.com/j4502-fs17/class/wiki/Assignment-%233:-Your-first-styled-website); [Meet with group](https://github.com/j4502-fs17/class/wiki/Assignment-%234:-Meet-with-group,-create-channel)|
-|4|Sept. 11/12|Color and Contrast||
-|4|Sept. 13/14|Typography|[Type and color assignment](https://github.com/j4502-fs17/class/wiki/Assignment-%235:-Type-and-color)|
-|5|Sept. 18/19|Usability and Accessibility||
+|3|Sept. 5/6|Intro to CSS; Introduce semester project options||
+|3|XXXXXX|CSS|[Meet with group](https://github.com/j4502-fs17/class/wiki/Assignment-%234:-Meet-with-group,-create-channel)|
+|4|Sept. 11/12|Color and Contrast|[Styled site](https://github.com/j4502-fs17/class/wiki/Assignment-%233:-Your-first-styled-website)|
+|4|Sept. 13/14|Typography||
+|5|Sept. 18/19|Usability and Accessibility|[Type and color assignment](https://github.com/j4502-fs17/class/wiki/Assignment-%235:-Type-and-color)|
 |5|Sept. 20/21|Usability and Accessibility|[Usability study](https://github.com/j4502-fs17/class/wiki/Assignment-%236:-Usability-Study)|
 |6|Sept. 25/26|HTML5||
 |6|Sept. 27/28|Mobile Considerations|[Creative Brief](https://github.com/j4502-fs17/class/wiki/Assignment-%237:-Creative-Brief-and-Style-Guide)|
@@ -79,8 +80,8 @@ We'll be using Slack to facilitate communication about the class, but important 
 |--------|--------------------------------------|------|
 |Aug. 25|[A1: Slack and Github](https://github.com/J4502-fs17/class/wiki/Assignment-%231:-Join-Slack-and-Github)|10|
 |Sept. 1|[A2: Your first site](https://github.com/J4502-fs17/class/wiki/Assignment-%232:-Build-Your-First-Website)|25|
-|Sept. 8|[A3: Your first styled site](https://github.com/J4502-fs17/class/wiki/Assignment-%233:-Your-first-styled-website)|35|
-|Sept. 10|[A4: Meet with group and create #Group-Channel](https://github.com/J4502-fs17/class/wiki/Assignment-%234:-Meet-with-group,-create-channel)|10|
+|Sept. 13|[A3: Your first styled site](https://github.com/J4502-fs17/class/wiki/Assignment-%233:-Your-first-styled-website)|35|
+|Sept. 20|[A4: Meet with group and create #Group-Channel](https://github.com/J4502-fs17/class/wiki/Assignment-%234:-Meet-with-group,-create-channel)|10|
 |Sept. 15|[A5: Type and color](https://github.com/J4502-fs17/class/wiki/Assignment-%235:-Type-and-color)|40|
 |Sept. 22|[A6: Usability study](https://github.com/J4502-fs17/class/wiki/Assignment-%236:-Usability-Study)|100|
 |Sept. 25|[A7: Creative brief](https://github.com/J4502-fs17/class/wiki/Assignment-%237:-Creative-Brief-and-Style-Guide)|50|
