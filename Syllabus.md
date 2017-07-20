@@ -50,9 +50,9 @@ We'll be using Slack to facilitate communication about the class, but important 
 |4|Sept. 13/14|Color and Contrast||
 |5|Sept. 18/19|Typography|[Type and color assignment](https://github.com/j4502-fs17/class/wiki/Assignment-%235:-Type-and-color)|
 |5|Sept. 20/21| Creative Brief||
-|6|Sept. 25/26|Creative Brief|[Creative Brief](https://github.com/j4502-fs17/class/wiki/Assignment-%237:-Creative-Brief-and-Style-Guide)|
-|6|Sept. 27/28|Mobile Considerations||
-|7|Oct. 2/3|Designing for Crisis||
+|6|Sept. 25/26|Mobile Considerations|[Creative Brief](https://github.com/j4502-fs17/class/wiki/Assignment-%237:-Creative-Brief-and-Style-Guide)|
+|6|Sept. 27/28|Designing for Crisis||
+|7|Oct. 2/3|Storyboarding and Planning||
 |7|Oct. 4/5|Workday for storyboards and mockups|[Storyboards and mockups](https://github.com/j4502-fs17/class/wiki/Assignment-%238:-Storyboards-and-Mockups)|
 |8|Oct. 9/10|Usability and Accessibility||
 |8|Oct. 11/12|TBA|[Usability study](https://github.com/j4502-fs17/class/wiki/Assignment-%236:-Usability-Study)|
