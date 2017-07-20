@@ -69,7 +69,7 @@ We'll be using Slack to facilitate communication about the class, but important 
 |XX|Week of Nov. 20|Thanksgiving break. No class|:poultry_leg:||
 |14|Nov. 27/28|Panel of journalists/alums||[Second draft critiques](https://github.com/j4502-fs17/class/wiki/Assignment-%2314:-Second-Draft-Critique)|
 |14|Nov. 29/30|Data, mapping, new tools from Google news|[Data, mapping assignment](https://github.com/j4502-fs17/class/wiki/Assignment-%2315:-Data-and-Mapping)|
-|15|Dec. 4/5|NO CLASS||
+|15|Dec. 4/5|TBA||
 |15|Dec. 6/7|Evaluations, workday, wrapups||
 |Final|7:30-9:30 a.m., Dec. 14|Final presentations! :heart_eyes_cat: **Attendance at the final is mandatory.**|[Final assignment](https://github.com/j4502-fs17/class/wiki/Final-Project)|
 
