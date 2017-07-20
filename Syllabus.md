@@ -81,7 +81,7 @@ We'll be using Slack to facilitate communication about the class, but important 
 |Sept. 1|[A2: Your first site](https://github.com/J4502-fs17/class/wiki/Assignment-%232:-Build-Your-First-Website)|25|
 |Sept. 13/14|[A3: HTML and CSS quiz](https://github.com/J4502-fs17/class/wiki/Assignment-%233:-HTML-and-CSS-quiz)|25|
 |Sept. 20|[A4: Meet with group and create #Group-Channel](https://github.com/J4502-fs17/class/wiki/Assignment-%234:-Meet-with-group,-create-channel)|10|
-|Sept. 20|[A5: Styles, type and color](https://github.com/J4502-fs17/class/wiki/Assignment-%235:-Type-and-color)|40|
+|Sept. 20|[A5: Styles, type and color](https://github.com/J4502-fs17/class/wiki/Assignment-%235:-Type-and-color)|50|
 |Sept. 22|[A6: Usability study](https://github.com/J4502-fs17/class/wiki/Assignment-%236:-Usability-Study)|100|
 |Sept. 25|[A7: Creative brief](https://github.com/J4502-fs17/class/wiki/Assignment-%237:-Creative-Brief-and-Style-Guide)|50|
 |Oct. 8|[A8: Storyboards and Mockups](https://github.com/J4502-fs17/class/wiki/Assignment-%238:-Storyboards-and-Mockups)|75|
