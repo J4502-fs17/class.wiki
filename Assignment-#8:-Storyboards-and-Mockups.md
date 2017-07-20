@@ -6,7 +6,7 @@ Note that you have two grades for this assignment: one (50 points) for turning i
 
 ### Due date
 
-This assignment is due by 11:59 p.m. on Sunday, Oct. 8.
+This assignment is due by 11:59 p.m. on Thursday, Oct. 5.
 
 ### Points possible
 
