@@ -1,6 +1,6 @@
 ## Overview
 
-The final draft of your site should incorporate all the feedback you've gotten up to this point and should be publication-ready. Rob should be able to take your templates and push them to the web the same day as you turn this in.
+The final draft of your site should incorporate all the feedback you've gotten up to this point and should be publication-ready. Rob and Elizabeth should be able to take your templates and push them to the web the same day as you turn this in.
 
 ### Due date
 
