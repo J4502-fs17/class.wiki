@@ -71,7 +71,7 @@ We'll be using Slack to facilitate communication about the class, but important 
 |14|Nov. 29/30|Data, mapping, new tools from Google news|[Data, mapping assignment](https://github.com/j4502-fs17/class/wiki/Assignment-%2315:-Data-and-Mapping)|
 |15|Dec. 4/5|NO CLASS||
 |15|Dec. 6/7|Evaluations, workday, wrapups||
-|Final|TBA|Final presentations! :heart_eyes_cat: **Attendance at the final is mandatory.**|[Final assignment](https://github.com/j4502-fs17/class/wiki/Final-Project)|
+|Final|7:30-9:30 a.m., Dec. 14|Final presentations! :heart_eyes_cat: **Attendance at the final is mandatory.**|[Final assignment](https://github.com/j4502-fs17/class/wiki/Final-Project)|
 
 ### Milestones and due dates
 
@@ -92,8 +92,8 @@ We'll be using Slack to facilitate communication about the class, but important 
 |Nov. 15|[A13: Second Drafts](https://github.com/J4502-fs17/class/wiki/Assignment-%2313:-Second-Drafts)|75|
 |Nov. 20|[A14: Second Draft Critiques](https://github.com/j4502-fs17/class/wiki/Assignment-%2314:-Second-Draft-Critique)|25|
 |Dec. 1|[A15: Data and Mapping](https://github.com/J4502-fs17/class/wiki/Assignment-%2315:-Data-and-Mapping)|10|
-|Dec. 11|[A16: Final Project Presentation](https://github.com/J4502-fs17/class/wiki/Final-Project)|250|
-|Dec. 11|[Participation](https://github.com/J4502-fs17/class/wiki/Assignment-%230:-Participation)|100|
+|Dec. 14|[A16: Final Project Presentation](https://github.com/J4502-fs17/class/wiki/Final-Project)|250|
+|Dec. 14|[Participation](https://github.com/J4502-fs17/class/wiki/Assignment-%230:-Participation)|100|
 
 ### Grade breakdown
 
