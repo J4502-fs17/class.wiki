@@ -1,6 +1,6 @@
 The date indicates when it's useful to read certain material. 
  
-Krug references [Don't Make Me Think Revisited](http://www.amazon.com/gp/product/0321965515?psc=1&redirect=true&ref_=od_aui_detailpages00); Keith references [Resilient Web Design](https://resilientwebdesign.com), and Wielgosik references [How to Code in HTML and CSS](http://howtocodeinhtml.com/).
+Keith references [Resilient Web Design](https://resilientwebdesign.com/), and Wielgosik references [How to Code in HTML and CSS](http://howtocodeinhtml.com/).
 
 |Date|Topic|Reading due for class
 |-----------|--------------------------------------|------|
