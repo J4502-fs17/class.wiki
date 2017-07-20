@@ -16,6 +16,6 @@ Due in class Sept. 13/14
 
 Check back for the Canvas quiz
 
-###Grading:
+### Grading:
 
 25 points 
