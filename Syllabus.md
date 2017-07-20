@@ -79,7 +79,7 @@ We'll be using Slack to facilitate communication about the class, but important 
 |--------|--------------------------------------|------|
 |Aug. 25|[A1: Slack and Github](https://github.com/J4502-fs17/class/wiki/Assignment-%231:-Join-Slack-and-Github)|10|
 |Sept. 1|[A2: Your first site](https://github.com/J4502-fs17/class/wiki/Assignment-%232:-Build-Your-First-Website)|25|
-|Sept. 10|[A3: Meet with group, create group channel](https://github.com/J4502-fs17/class/wiki/Assignment-%233:-Meet-with-group,-create-channel)
+|Sept. 10|[A3: Meet with group, create group channel](https://github.com/J4502-fs17/class/wiki/Assignment-%233:-Meet-with-group,-create-channel)|10|
 |Sept. 13/14|[A4: HTML and CSS quiz](https://github.com/J4502-fs17/class/wiki/Assignment-%234:-HTML-and-CSS-quiz)|25|
 |Sept. 20|[A5: Styles, type and color](https://github.com/J4502-fs17/class/wiki/Assignment-%235:-Type-and-color)|50|
 |Sept. 25|[A6: Creative brief and style guide](https://github.com/J4502-fs17/class/wiki/Assignment-%236:-Creative-Brief-and-Style-Guide)|50|
