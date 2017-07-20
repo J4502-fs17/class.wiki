@@ -12,7 +12,7 @@ This assignment is due by 5 p.m. on Monday, Sept. 25.
 ### Directions
 - Create *one* creative brief and style guide per team.
 - Must be in .PDF format
-- Must be named in this format: "group-name-A7.pdf", where group-name is your group's name.
+- Must be named in this format: "group-name-A6.pdf", where group-name is your group's name.
 - Upload that .PDF to your team's Slack Channel
 - @ Rob and Elizabeth to make sure we see it
 - One of us will :+1: it to let you know we've seen it
