@@ -55,7 +55,7 @@ We'll be using Slack to facilitate communication about the class, but important 
 |7|Oct. 2/3|Storyboarding and Planning||
 |7|Oct. 4/5|Workday for storyboards and mockups|[Storyboards and mockups](https://github.com/J4502-fs17/class/wiki/Assignment-%237:-Storyboards-and-Mockups)|
 |8|Oct. 9/10|Usability and Accessibility||
-|8|Oct. 11/12|TBA|[Usability study](https://github.com/j4502-fs17/class/wiki/Assignment-%238:-Usability-Study)|
+|8|Oct. 11/12|HTML5|[Usability study](https://github.com/j4502-fs17/class/wiki/Assignment-%238:-Usability-Study)|
 |9|Oct. 16/17|Workday for first drafts||
 |9|Oct. 18/19|Present First Drafts|[First drafts](https://github.com/j4502-fs17/class/wiki/Assignment-%239:-First-Drafts)|
 |10|Oct. 23/24|Intro to Flexbox||
