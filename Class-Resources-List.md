@@ -112,6 +112,7 @@ Perfect Paragraph](https://betterwebtype.com/triangle)
 
 ## Design Inspiration
 - [WaPo on solar eclipses](https://www.washingtonpost.com/graphics/national/eclipse/?tid=sm_tw&utm_term=.67e36f665299)
+- [Summers Are Getting Hotter](https://www.nytimes.com/interactive/2017/07/28/climate/more-frequent-extreme-summer-heat.html)
 - [A Single Div](http://a.singlediv.com)
 - [Borderland](http://apps.npr.org/borderland/)
 - [Dogs of NYC](http://project.wnyc.org/dogs-of-nyc/)
