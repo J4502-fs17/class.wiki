@@ -11,7 +11,7 @@
 * [A8: Usability study](https://github.com/j4502-fs17/class/wiki/Assignment-%238:-Usability-Study)
 * [A9: First Drafts](https://github.com/J4502-fs17/class/wiki/Assignment-%239:-First-Drafts)
 * [A10: Flexbox](https://github.com/j4502-fs17/class/wiki/Assignment-%2310:-Flexbox)
-* [A11: Responsive Design](https://github.com/j4502-fs17/class/wiki/Assignment-%2311:-Responsive-Design)
+* [A11: Grid](https://github.com/J4502-fs17/class/wiki/Assignment-%2311:-Grid)
 * [A12: Javascript](https://github.com/j4502-fs17/class/wiki/Assignment-%2312:-Javascript-and-jQuery)
 * [A13: Second Drafts](https://github.com/j4502-fs17/class/wiki/Assignment-%2313:-Second-Drafts)
 * [A14: Second Draft Critique](https://github.com/j4502-fs17/class/wiki/Assignment-%2314:-Second-Draft-Critique)
