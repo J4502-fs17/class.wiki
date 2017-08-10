@@ -38,7 +38,7 @@ We'll be using Slack to facilitate communication about the class, but important 
 
 ### Course schedule
 
-**Note: Due to the solar eclipse, we will not hold class Monday, Aug. 21 (Rob's section). To get us back on schedule, Elizabeth's class will not meet on Thursday, Sept. 7; at that point we'll be teaching the same thing Monday-Tuesday and Wednesday-Thursday. 
+**Note:** Due to the solar eclipse, we will not hold class Monday, Aug. 21 (Rob's section). To get us back on schedule, Elizabeth's class will not meet on Thursday, Sept. 7; at that point we'll be teaching the same thing Monday-Tuesday and Wednesday-Thursday. 
 
 |Week|Class Dates|Topic|Due|
 |---|---|---|---|
