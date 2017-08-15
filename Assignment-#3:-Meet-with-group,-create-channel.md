@@ -16,7 +16,7 @@ Pretty simple -- meet with people, get to know one another. If you're having tro
 
 ### Part 2: Create your group channel in Slack and repository on Github
 
-Just what it sounds like -- [create a channel](https://slack.zendesk.com/hc/en-us/articles/201402297-Creating-a-channel), and add your group members to it. Please make sure your channel is set to public.
+Just what it sounds like -- [create a channel](https://slack.zendesk.com/hc/en-us/articles/201402297-Creating-a-channel), and add your group members to it. Please make sure your channel is set to public. Please also indicate which section you're part of -- that is, name your group something like #ferguson1 or #kta2, so that we have the project and section in the group name. 
 
 Also, add a repository for your group on Github.
 
