@@ -1,5 +1,7 @@
 ## Welcome to J4502!
 
+For a printable version of this syllabus, [click here](https://github.com/j4502-fs17/class/wiki/Syllabus). 
+
 #### Meeting Times
 
 Section 1: 2-3:15 p.m. Monday/Wednesday, 110 Lee Hills Hall
