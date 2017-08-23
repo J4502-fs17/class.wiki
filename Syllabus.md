@@ -1,6 +1,6 @@
 ## Welcome to J4502!
 
-For a printable version of this syllabus, [click here](https://github.com/j4502-fs17/class/wiki/Syllabus). 
+For a printable version of this syllabus, [click here](https://gitprint.com/j4502-fs17/class/wiki/Syllabus). 
 
 #### Meeting Times
 
