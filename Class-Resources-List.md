@@ -12,6 +12,7 @@ Here you'll find a list of class resources that will help you through various as
 - [Continuum](https://adactio.com/journal/6692/)
 - [The Long Web](http://aneventapart.com/news/post/the-long-web-by-jeremy-keith-an-event-apart-video)
 - [What Comes Next is the Future](https://vimeo.com/177267839)
+- [What We Get Wrong About Technology](http://timharford.com/2017/08/what-we-get-wrong-about-technology/)
 
 ## Designing With Kindness
 - [Inadvertent Algorithmic Cruelty](http://meyerweb.com/eric/thoughts/2014/12/24/inadvertent-algorithmic-cruelty/)
