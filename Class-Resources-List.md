@@ -152,6 +152,7 @@ Perfect Paragraph](https://betterwebtype.com/triangle)
 
 ## Great Style Guides or Brand Guidelines
 
+- [BBC GEL](http://www.bbc.co.uk/gel)
 - [Yelp](https://www.yelp.com/styleguide)
 - [Heroku](https://www.lightningdesignsystem.com/)
 - [Github](http://primercss.io/colors/)
