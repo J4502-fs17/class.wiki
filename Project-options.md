@@ -23,9 +23,9 @@ Contact is Dr. Beverly Horvit, horvitb@missouri.edu.
 
 ### Society for News Design -- College News Design Contest
 
-MU's Student Society for News Design partnered with Michigan State's organization to put together an all-online design contest for student designers in the spring of 2017. We'll do it again for 2018.
+MU's Student Society for News Design partnered with Michigan State's organization to put together an all-online design contest for student designers in the spring of 2017. We'll do it again for 2018. The contest includes categories for print newspaper and magazine designs as well as multimedia, video and interactives.
 
-We need a standalone website that explains the contest and has forms for entries, but also displays winners from the previous year and could possibly hold years' past as well. You can find [the previous site here.](http://msusnd.org/2017-design-contest/) It's not currently mobile-friendly, and it's missing branding of the organizations putting it on.
+We need a standalone website that explains the contest and has forms for entries, but also displays winners from the previous year and could possibly hold years' past as well. You can find [the previous site here.](http://msusnd.org/2017-design-contest/) It's not currently mobile-friendly, and it's missing branding of the organizations putting it on. It also doesn't do the best job displaying winners, especially the interactives and multimedia pieces.
 
 The site navigation is also tied to Michigan State's SND chapter. This would be a standalone site, so all of that would go away, though we'd want to link to the schools' sites and SND National.
 
