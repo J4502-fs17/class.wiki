@@ -19,9 +19,16 @@ Here you'll find a list of class resources that will help you through various as
 - [Well, That Escalated Quickly](http://meyerweb.com/eric/thoughts/2014/12/27/well-that-escalated-quickly/)
 - [Content For Kindness](http://www.sarawb.com/2015/09/10/everybody-hurts-content-for-kindness/)
 - [What Would a Human Do?](http://meyerweb.com/eric/thoughts/2017/02/17/preview-video-what-would-a-human-do/)
+
+## Accessibility
+
+- [Inclusive Design (Microsoft)](https://www.microsoft.com/en-us/design/inclusive)
 - [Vox Media Accessibility Guidelines](http://accessibility.voxmedia.com)
 - [Getting Started with VoiceOver](https://bocoup.com/blog/getting-started-with-voiceover-accessibility)
 - [Empathy Prompts](https://empathyprompts.net/)
+- [Designing for Accessibility (SOFLUX)](https://www.slideshare.net/donahuephoto/designing-for-accessibility-soflux)
+- [Accessibility is Not Enough](https://www.nngroup.com/articles/accessibility-is-not-enough/)
+- [All technology is assistive](https://backchannel.com/all-technology-is-assistive-ac9f7183c8cd#.s5y72qvbg)
 
 ## Design Philosophy
 
