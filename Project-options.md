@@ -20,3 +20,13 @@ Each year, the society also honors the best research book about journalism and m
 Although the organization is relatively active, [its website is static and dated](http://www.kappataualpha.org). When students join KTA, they pledge to dedicate themselves to “the highest ideals of journalism and mass communication,” as well as “skill and artistry in presentation.”  It’s time for KTA’s website to get an upgrade that better reflects the high-performing journalism students and researchers it honors.
 
 Contact is Dr. Beverly Horvit, horvitb@missouri.edu. 
+
+### Society for News Design -- College News Design Contest
+
+MU's Student Society for News Design partnered with Michigan State's organization to put together an all-online design contest for student designers in the spring of 2017. We'll do it again for 2018.
+
+We need a standalone website that explains the contest and has forms for entries, but also displays winners from the previous year and could possibly hold years' past as well. You can find [the previous site here.](http://msusnd.org/2017-design-contest/). It's not currently mobile-friendly, and it's missing branding of the organizations putting it on.
+
+The site navigation is also tied to Michigan State's SND chapter. This would be a standalone site, so all of that would go away, though we'd want to link to the schools' sites and SND National.
+
+Contact is Elizabeth Stephens stephensec@missouri.edu or via Slack.
