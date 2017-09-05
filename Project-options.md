@@ -10,6 +10,13 @@ By 5 p.m. Wednesday, Sept. 7, send your top three preferences ranked to Rob and 
 
 3. Table gaming website — I'm a strat-comm student looking for experience in designing sites for a wide range of audiences.
 
+###Ferguson Research
+
+Drs. Cristina Mislán (Journalism School) and Amalia Dache-Gerbino (College of Education) are completing the collection of data from a research project on the Ferguson Movement in St. Louis, Missouri. This research project intersects the scholarly areas of critical geography, media and social movements. The project’s goal was to provide insight into a historical moment in which thousands of people gathered to protest the killing of Michael Brown, a black high school graduate, in Ferguson, Missouri. Included in their data collection are interviews with local activists, media archives (e.g. testimonials, photographs, etc.), social media data (e.g. Twitter meta data), and geographical data (maps, etc.). The purpose of this project is to tell the story or stories of the Ferguson Movement from the perspectives of those whose lived experiences are embedded within the history of St. Louis, Missouri. In doing so, their project re-frames the larger national narrative about activism and the Black Lives Matter movement. It tells a more specific and locally-based narrative of the movement.
+ 
+One of the outcomes for this project includes publishing a report that summarizes the study’s findings. This “report” would be shared with various stakeholders (e.g. activists, government officials, news organizations, etc.). We would like to create a website that would be shared with communities outside of academia to shed light on the issues of police brutality, social justice journalism, and racial and class justice.
+
+Contact is Dr. Cristina Mislan, mislanc@missouri.edu.
 
 ### Kappa Tau Alpha website redesign
 
