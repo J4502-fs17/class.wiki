@@ -37,3 +37,13 @@ We need a standalone website that explains the contest and has forms for entries
 The site navigation is also tied to Michigan State's SND chapter. This would be a standalone site, so all of that would go away, though we'd want to link to the schools' sites and SND National.
 
 Contact is Elizabeth Stephens stephensec@missouri.edu or via Slack.
+
+### Table Gaming website
+
+More details to come.
+
+[Current site](http://www.oddbirdgames.com/)
+
+[Missourian article](https://www.columbiamissourian.com/news/higher_education/fueled-by-love-of-games-mu-professor-creates-successful-board/article_1415f2a4-fd3b-11e6-8a07-5303668233d9.html)
+
+Contact is Mark Swanson swansonmk@missouri.edu
