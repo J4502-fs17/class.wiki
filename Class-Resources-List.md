@@ -148,6 +148,7 @@ Perfect Paragraph](https://betterwebtype.com/triangle)
 - [Google Street View resources](https://www.google.com/maps/streetview/)
 - [Streetview Embed](http://streetview-embed.appspot.com)
 - [Streetview Embed on Github](https://github.com/Filutkie/streetview-embed)
+- [Embedding VR view from Google](https://developers.google.com/vr/concepts/vrview)
 
 ## Mapping and Visualization
 - [Always Make A Map (But Don't Always Publish It)](https://docs.google.com/presentation/d/1aVccIDZz2prNA1stj4aGZPyC37k8rtjQgoXMGX7LyY8/edit#slide=id.g14d5aa5a22_0_106)
