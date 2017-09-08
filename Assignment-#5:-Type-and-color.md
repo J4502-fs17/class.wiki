@@ -26,10 +26,9 @@ Style your content using CSS, in an external stylesheet. You must include:
 
 * Image: remove the border from your linked image (don’t forget this one; it doesn’t show up by default on most Mac browsers).
 
-* Background: Give something on the page a background color or background image
-<a href="https://www.google.com/fonts#">Find the Google fonts you want to use here.</a> Add the link to the font in your html, and use the correct naming convention in your CSS. You'll need a full font stack in your CSS — the Google font, similar system font and serif or sans serif. Example: font-family: 'Roboto', Helvetica, sans-serif;
+* Background: Give something on the page a background color or background image. Use a color scheme to define the areas of the site, including the header, navigation, body and footer. 
 
-Use a color scheme to define the areas of the site, including the header, navigation, body and footer. 
+* Type: <a href="https://www.google.com/fonts#">Find the Google fonts you want to use here.</a> Add the link to the font in your html, and use the correct naming convention in your CSS. You'll need a full font stack in your CSS — the Google font, similar system font and serif or sans serif. Example: font-family: 'Roboto', Helvetica, sans-serif;
 
 **Important**: We're not grading you on how well your site is designed at this point -- the goal of this assignment is to make sure you can style your site and add fonts. 
 
