@@ -155,9 +155,6 @@ Perfect Paragraph](https://betterwebtype.com/triangle)
 - [The Data Visualization Catalogue](http://www.datavizcatalogue.com/index.html)
 - [Ann K. Emery's Chart Choosing Tool](http://annkemery.com/essentials/)
 
-## The Creative Process
-- [McDonald's Theory](https://medium.com/@ienjoy/mcdonalds-theory-9216e1c9da7d#.h8pwnp6oc)
-
 ## Great Style Guides or Brand Guidelines
 
 - [BBC GEL](http://www.bbc.co.uk/gel)
