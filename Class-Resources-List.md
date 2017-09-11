@@ -101,6 +101,7 @@ Perfect Paragraph](https://betterwebtype.com/triangle)
 - [A Visual Lexicon](https://robinrendle.com/essays/a-visual-lexicon/)
 - [A Few Basic Typefaces](http://fontsinuse.com/uses/14164/massimo-vignelli-s-a-few-basic-typefaces)
 - [Why do pull quotes exist on the web?](https://adactio.com/journal/11102)
+- [Web Safe Fonts from W3](https://www.w3schools.com/cssref/css_websafe_fonts.asp)
 
 ## Content Blocking
 - [Content Blocking Primer](http://meyerweb.com/eric/thoughts/2015/09/19/content-blocking-primer/)
