@@ -20,7 +20,7 @@ Style your content using CSS, in an external stylesheet. You must include:
 
 * Positioning: Center your content in the browser window
 
-* Type: change in type: size, weight, color, alignment. You must use system fonts and define a font stack (see references on delicious to tell what's a web safe font). Define a font style for paragraphs and headings.
+* Type: change in type: size, weight, color, alignment. You must use system fonts and define a font stack (see references on the [class resource page](https://github.com/J4502-fs17/class/wiki/Class-Resources-List) to tell what's a web safe font). Define a font style for paragraphs and headings.
 
 * Links/Navigation: Display vertically on mobile. Remove default browser styles (bullets) and make sure that they can be distinguished from one another visually. 
 
