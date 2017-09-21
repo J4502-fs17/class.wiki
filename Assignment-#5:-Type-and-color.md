@@ -22,7 +22,7 @@ Style your content using CSS, in an external stylesheet. You must include:
 
 * Type: change in type: size, weight, color, alignment. You must use system fonts and define a font stack (see references on the [class resource page](https://github.com/J4502-fs17/class/wiki/Class-Resources-List) to tell what's a web safe font). Define a font style for paragraphs and headings.
 
-* Links/Navigation: Display vertically on mobile. Remove default browser styles (bullets) and make sure that they can be distinguished from one another visually. 
+* Links/Navigation: Display vertically on mobile. Remove default browser styles (bullets and underlines) and make sure that they can be distinguished from one another visually. 
 
 * Image: remove the border from your linked image (don’t forget this one; it doesn’t show up by default on most Mac browsers).
 
