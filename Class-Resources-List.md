@@ -87,6 +87,9 @@ Here you'll find a list of class resources that will help you through various as
 - [Dive Into Flexbox](https://bocoup.com/weblog/dive-into-flexbox)
 - [CSS Writing Mode (Vertical type) explainer](https://ishadeed.com/article/css-writing-mode/)
 
+## JavaScript 
+- [PlainJS](https://plainjs.com)
+
 ## Typography
 - [Web Design Is 95% Typography](https://ia.net/know-how/the-web-is-all-about-typography-period)
 - [Butterick's Practical Typography](http://practicaltypography.com)
