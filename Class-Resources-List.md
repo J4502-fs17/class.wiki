@@ -179,6 +179,7 @@ Perfect Paragraph](https://betterwebtype.com/triangle)
 - [Prototyping: Fake It Till You Make It (Apple)](https://developer.apple.com/videos/play/design/12/)
 - [Interface Sketch Templates](http://www.interfacesketch.com)
 - [Draw.io sketching website](https://www.draw.io)
+- [Sneakpeekit (printable grids for drawing)](http://sneakpeekit.com)
 
 ## One-Liners
 
