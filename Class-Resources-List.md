@@ -70,6 +70,9 @@ Here you'll find a list of class resources that will help you through various as
 - [CSS3 Cheat Sheet](http://websitesetup.org/css3-cheat-sheet/)
 - [Vertical Alignment in CSS](http://zerosixthree.se/vertical-align-anything-with-just-3-lines-of-css/)
 - [Using Viewport Units in CSS](https://www.lullabot.com/articles/unexpected-power-of-viewport-units-in-css#/)
+- [Positioning](https://www.w3schools.com/cssref/pr_class_position.asp)
+- [Backgrounds](https://www.w3schools.com/css/css_background.asp)
+- [Transparent Backgrounds](https://css-tricks.com/snippets/css/transparent-background-images/)
 
 ## Grid References
 - [CSS Grid Builder](http://zurb.com/playground/css-grid-builder)
@@ -106,6 +109,9 @@ Perfect Paragraph](https://betterwebtype.com/triangle)
 - [A Few Basic Typefaces](http://fontsinuse.com/uses/14164/massimo-vignelli-s-a-few-basic-typefaces)
 - [Why do pull quotes exist on the web?](https://adactio.com/journal/11102)
 - [Web Safe Fonts from W3](https://www.w3schools.com/cssref/css_websafe_fonts.asp)
+
+## Browser Testing 
+- [Can I Use _____?](https://caniuse.com/#)
 
 ## Content Blocking
 - [Content Blocking Primer](http://meyerweb.com/eric/thoughts/2015/09/19/content-blocking-primer/)
@@ -159,6 +165,11 @@ Perfect Paragraph](https://betterwebtype.com/triangle)
 - [Always Make A Map (But Don't Always Publish It)](https://docs.google.com/presentation/d/1aVccIDZz2prNA1stj4aGZPyC37k8rtjQgoXMGX7LyY8/edit#slide=id.g14d5aa5a22_0_106)
 - [The Data Visualization Catalogue](http://www.datavizcatalogue.com/index.html)
 - [Ann K. Emery's Chart Choosing Tool](http://annkemery.com/essentials/)
+
+## Embedding Youtube and Twitter 
+
+- [Fluid Width Video](https://css-tricks.com/NetMag/FluidWidthVideo/Article-FluidWidthVideo.php)
+- [Twitter Publish](https://publish.twitter.com/#)
 
 ## Great Style Guides or Brand Guidelines
 
