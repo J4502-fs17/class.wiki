@@ -3,7 +3,7 @@
 This will be a live version of your site, with pages built and styles applied. It will also be the first time we get to see your sites live, and hear in class your explanations for what you've built.
 
 ### Due date
-This assignment is due by Rob's (Section 1) class time, 2 p.m. on Wednesday, Oct. 18.
+This assignment is due at 2 p.m. on Wednesday, Oct. 18 for Rob's class and 12:30 p.m. Thursday, Oct. 19 for Elizabeth's class.
 
 ### Points possible
 
