@@ -65,6 +65,6 @@ Hands On: Google Trends
 
 Get hands on with real-time data sets using Google Trends. See examples of how news outlets and strategic communications players are using the tool to find and capitalize on what’s happening online.
 
-##tl;dr:
+**tl;dr:**
 
 Extra credit. Go to it, write up a couple paragraphs about what you learned, and send it to us by 5 p.m. Friday, Nov. 3. Worth 20 points, 2% of your grade. 
