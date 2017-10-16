@@ -74,7 +74,7 @@ Here you'll find a list of class resources that will help you through various as
 - [Backgrounds](https://www.w3schools.com/css/css_background.asp)
 - [Transparent Backgrounds](https://css-tricks.com/snippets/css/transparent-background-images/)
 
-## Grid References
+## Grid (Background) References
 - [CSS Grid Builder](http://zurb.com/playground/css-grid-builder)
 - [Grid Calculator](http://gridcalculator.dk/)
 - [The Infinite Grid](http://alistapart.com/article/the-infinite-grid)
@@ -89,6 +89,13 @@ Here you'll find a list of class resources that will help you through various as
 - [A Visual Guide to CSS3 Flexbox Properties](https://scotch.io/tutorials/a-visual-guide-to-css3-flexbox-properties)
 - [Dive Into Flexbox](https://bocoup.com/weblog/dive-into-flexbox)
 - [CSS Writing Mode (Vertical type) explainer](https://ishadeed.com/article/css-writing-mode/)
+
+## Grid (CSS Specification) 
+- [Adding Grid to an existing design](https://alistapart.com/article/practical-grid)
+- [CSS Grid Garden](http://cssgridgarden.com)
+- [Here's a Super Quick Way to Try out CSS Grid](http://jensimmons.com/post/aug-15-2017/heres-super-quick-way-try-out-css-grid)
+- [This website now uses Grid layout](https://hiddedevries.nl/en/blog/2017-07-11-this-website-now-uses-grid-layout)
+- [CSS Grid Layout & Flexbox City (big link dump from Zeldman)](http://www.zeldman.com/2016/03/17/css-grid-layout-and-flexbox-city/)
 
 ## JavaScript 
 - [PlainJS](https://plainjs.com)
