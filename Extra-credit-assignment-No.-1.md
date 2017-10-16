@@ -12,7 +12,7 @@ Hi all, there's an opportunity for you to earn some extra credit points by atten
 
 All sessions will be held in the Palmer Room/RJI 100/The Fishbowl 
 
-‪## Thursday November 2
+‪## Thursday, November 2
  
 9 a.m. – 10:30 a.m.
 
@@ -39,7 +39,7 @@ Hands On: Find/Chart/Trend - Using data with Google Tools
 Get hands on with real-time data sets using Google Trends. See examples of how news outlets and strategic communications players are using the tool to find and capitalize on what’s happening online.
  
  
-##Friday November 3
+## Friday, November 3
  
 9 a.m. – 10:30 a.m. 
 
