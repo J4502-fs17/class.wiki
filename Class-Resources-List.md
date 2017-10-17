@@ -91,6 +91,7 @@ Here you'll find a list of class resources that will help you through various as
 - [CSS Writing Mode (Vertical type) explainer](https://ishadeed.com/article/css-writing-mode/)
 
 ## Grid (CSS Specification) 
+- [Grid By Example](https://gridbyexample.com/learn/)
 - [Adding Grid to an existing design](https://alistapart.com/article/practical-grid)
 - [CSS Grid Garden](http://cssgridgarden.com)
 - [Here's a Super Quick Way to Try out CSS Grid](http://jensimmons.com/post/aug-15-2017/heres-super-quick-way-try-out-css-grid)
