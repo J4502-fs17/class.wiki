@@ -3,7 +3,7 @@
 The second draft of your site should incorporate feedback that you got on your first draft and **build out the desktop version**. It would be highly unusual to present a second draft that's unchanged from the first draft. These sites should also be using media queries or some similar technique to switch the display when it goes from mobile to desktop view.  
 
 ### Due date
-This assignment is due by Rob's (section 1) class time, 2 p.m., on Wednesday, Nov. 15
+This assignment is due by class time: Rob's (section 1) 2 p.m. Wednesday, Nov. 15 and Elizabeth's (section 2) 12:30 p.m. Thursday, Nov. 16.
 
 ### Points possible
 
