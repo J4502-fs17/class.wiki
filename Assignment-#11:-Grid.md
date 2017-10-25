@@ -8,7 +8,7 @@ This is due by 5 p.m. on Friday, Nov. 3
 
 ### Points possible
 
-50
+60
 
 ### Steps to take:
 
