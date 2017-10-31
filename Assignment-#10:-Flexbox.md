@@ -21,8 +21,8 @@ You may need to add additional content to your site to accomplish the required t
 * An image that floats next to text in the main bar on desktop as opposed to stacked in the text on mobile.
 
 ### Grading:
-* All required content there (25 points)
-* Coded correctly — use of flexbox to accomplish the tasks listed above in your external CSS stylesheet (10 points)
+* All required content there (15 points)
+* Coded correctly — use of flexbox to accomplish the tasks listed above in your external CSS stylesheet (20 points)
 * CSS validates (5 points)
 
 Total: 40 points
