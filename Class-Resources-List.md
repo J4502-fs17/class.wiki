@@ -98,6 +98,7 @@ Here you'll find a list of class resources that will help you through various as
 - [CSS Grid Gotchas and Stumbling Blocks](https://www.smashingmagazine.com/2017/09/css-grid-gotchas-stumbling-blocks/)
 - [This website now uses Grid layout](https://hiddedevries.nl/en/blog/2017-07-11-this-website-now-uses-grid-layout)
 - [CSS Grid Layout & Flexbox City (big link dump from Zeldman)](http://www.zeldman.com/2016/03/17/css-grid-layout-and-flexbox-city/)
+- [Flexbox and Grids, your layout’s best friends](https://aerolab.co/blog/flexbox-grids/)
 
 ## JavaScript 
 - [PlainJS](https://plainjs.com)
