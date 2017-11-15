@@ -3,7 +3,7 @@
 It's common in any design environment to give and get feedback, so this will give you some experience on how to write feedback for your classmates. So this assignment will give you a chance to do that. You'll need to pay attention during the presentations to write good feedback. *These assignments will be shared with the groups, so keep that in mind.*
 
 ### Due date
-This assignment is due by 5 p.m. on Monday, Nov. 20.
+This assignment is due by 5 p.m. on Monday, Nov. 27.
 
 ### Points possible
 
@@ -15,11 +15,26 @@ We will assign project teams to critique other teams' sites. So, once you have y
 
 Here are the assignments. Remember this is an individual assignment, but we're assigning who critiques who based on teams.
 
-* TBA 
+* Ferguson critiques KTA 
+* KTA critiques SSND 
+* SSND critiques Table Gaming
+* Table Gaming critiques Ferguson  
 
 Here are the class project websites:
 
-* TBA
+**Rob's class:** 
+
+* https://j4502-fs17.github.io/ferguson1/
+* https://j4502-fs17.github.io/kta1/
+* https://j4502-fs17.github.io/ssnd1/index.html
+* https://j4502-fs17.github.io/Tablegaming1/
+
+**Elizabeth's class:**
+
+* https://j4502-fs17.github.io/ferguson2/
+* https://j4502-fs17.github.io/kta2/homepage.html
+* https://j4502-fs17.github.io/snd2/
+* https://j4502-fs17.github.io/tablegaming2/
 
 Do:
 
