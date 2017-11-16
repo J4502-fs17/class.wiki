@@ -33,7 +33,7 @@ Here are the class project websites:
 
 * https://j4502-fs17.github.io/ferguson2/
 * https://j4502-fs17.github.io/kta2/homepage.html
-* https://j4502-fs17.github.io/snd2/
+* https://j4502-fs17.github.io/snd2/homepage.html
 * https://j4502-fs17.github.io/tablegaming2/
 
 Do:
