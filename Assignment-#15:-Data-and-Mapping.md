@@ -23,7 +23,7 @@ Your site should have:
 * The map, like the rest of your site, should be responsive
 
 
-###Grading:
+### Grading:
 
 Map exists (5 points)
 
@@ -31,7 +31,7 @@ Coded correctly — is responsive (5 points)
 
 Total: 10 points
 
-###Turning it in
+### Turning it in
 
 Send your link from Github Pages to Elizabeth and Rob via DM on Slack.
 
