@@ -22,7 +22,6 @@ Your site should have:
 
 * The map, like the rest of your site, should be responsive
 
-
 ### Grading:
 
 Map exists (5 points)
