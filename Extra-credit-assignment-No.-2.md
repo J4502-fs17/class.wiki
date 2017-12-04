@@ -14,7 +14,7 @@ This is due by 5 p.m. on Monday, Dec. 4
 
 * Take a 360 degree picture with the Google Streetview app on your phone or with a 360 degree camera of some sort. (Can't get the Streetview app on your phone? Borrow one.  
 
-* Embed it on your website using the link above. 
+* Embed it on your website using the link from Google.  
 
 ### Grading:
 
