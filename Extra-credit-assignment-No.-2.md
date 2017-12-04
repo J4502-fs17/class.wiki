@@ -1,6 +1,6 @@
 ## Overview
 
-Take and embed a 360 degree photosphere on your website. You can embed a photosphere using this tool: http://suddenlink.net/popenoe/tools/embedding-tool.htm
+Take and embed a 360 degree photosphere on your website. You can embed a photosphere using the link provided by Google.
 
 ### Due date
 
