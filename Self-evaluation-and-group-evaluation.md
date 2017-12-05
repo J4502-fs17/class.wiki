@@ -28,7 +28,7 @@ If it weren't for Slack, I would have no idea who this person is. He didn't cont
 
 ### When is this due?
 
-By our final time, TBA
+By our final time. (7:30 a.m. Dec. 14 for Elizabeth's class)
 
 ### How should we submit it?
 
