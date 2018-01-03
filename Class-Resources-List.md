@@ -102,6 +102,8 @@ Here you'll find a list of class resources that will help you through various as
 
 ## JavaScript 
 - [PlainJS](https://plainjs.com)
+- [Robust JavaScript](https://molily.de/robust-javascript/)
+- [Eloquent JavaScript](http://eloquentjavascript.net)
 
 ## Typography
 - [Web Design Is 95% Typography](https://ia.net/know-how/the-web-is-all-about-typography-period)
