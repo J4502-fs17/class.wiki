@@ -81,6 +81,7 @@ Here you'll find a list of class resources that will help you through various as
 
 ## Image References
 - [Responsive Image Breakpoints Generator](http://www.responsivebreakpoints.com)
+- [Awesome, Free, Customizable SVG Icons](https://undraw.co)
 
 ## Flexbox
 - [Learn Layout: Flexbox](http://learnlayout.com/flexbox.html)
