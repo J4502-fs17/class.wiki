@@ -143,6 +143,7 @@ Perfect Paragraph](https://betterwebtype.com/triangle)
 - [Pirate Fishing Story](http://www.aljazeera.com/programmes/peopleandpower/2012/01/201212554311540797.html)
 
 ## Design Inspiration
+- [A field guide to the musical leitmotifs of Star Wars](https://www.newyorker.com/culture/culture-desk/a-field-guide-to-the-musical-leitmotifs-of-star-wars)
 - [Data Ghosts](https://apps.sciencefriday.com/data/ghosts.html)
 - [WaPo on solar eclipses](https://www.washingtonpost.com/graphics/national/eclipse/?tid=sm_tw&utm_term=.67e36f665299)
 - [Summers Are Getting Hotter](https://www.nytimes.com/interactive/2017/07/28/climate/more-frequent-extreme-summer-heat.html)
