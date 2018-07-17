@@ -12,7 +12,7 @@ Section 2: 12:30-1:45 p.m. Tuesday/Thursday, 45 Walter Williams Hall
 
 **Elizabeth Stephens**
 
-Office: 316D Lee Hills Hall
+Office: 307 Lee Hills Hall
 
 Office phone: 573-882-9951
 
@@ -42,7 +42,7 @@ We'll be using Slack to facilitate communication about the class, but important 
 
 |Week|Class Dates|Topic|Due|
 |---|---|---|---|
-|1|Aug. 21-23|Intro to course, review syllabus and go over course expectations and design examples.|[Join Slack and Github](https://github.com/j4502-fs18/class/wiki/Assignment-%231:-Join-Slack-and-Github)|
+|1|Aug. 21 and 23|Intro to course, review syllabus and go over course expectations and design examples.|[Join Slack and Github](https://github.com/j4502-fs18/class/wiki/Assignment-%231:-Join-Slack-and-Github)|
 |2|Aug. 28|Introduction to HTML||
 |2|Aug. 30|Github and Atom; build your first website|[First site](https://github.com/j4502-fs18/class/wiki/Assignment-%232:-Build-Your-First-Website)|
 |3|Sept. 4|CSS; Introduce semester project options|[Meet with group](https://github.com/J4502-fs18/class/wiki/Assignment-%233:-Meet-with-group,-create-channel)|
