@@ -51,14 +51,14 @@ We'll be using Slack to facilitate communication about the class, but important 
 |4|Sept. 13|Typography|[Type and color assignment](https://github.com/j4502-fs18/class/wiki/Assignment-%235:-Type-and-color)|
 |5|Sept. 18|Creative Brief||
 |5|Sept. 20| Creative Brief|[Creative Brief](https://github.com/J4502-fs18/class/wiki/Assignment-%236:-Creative-Brief-and-Style-Guide)|
-|6|Sept. 25|Mobile Considerations|[Creative Brief](https://github.com/J4502-fs18/class/wiki/Assignment-%236:-Creative-Brief-and-Style-Guide)|
+|6|Sept. 25|Mobile Considerations||
 |6|Sept. 27|Designing for Crisis||
 |7|Oct. 2|Storyboarding and Planning||
 |7|Oct. 4|Workday for storyboards and mockups|[Storyboards and mockups](https://github.com/J4502-fs18/class/wiki/Assignment-%237:-Storyboards-and-Mockups)|
-|8|Oct. 9|Usability and Accessibility||
-|8|Oct. 11|HTML5|[Usability study](https://github.com/j4502-fs18/class/wiki/Assignment-%238:-Usability-Study)|
+|8|Oct. 9|Workday for first drafts||
+|8|Oct. 11|Present first drafts|[First drafts](https://github.com/j4502-fs18/class/wiki/Assignment-%239:-First-Drafts)|
 |9|Oct. 16|Workday for first drafts||
-|9|Oct. 18|Present First Drafts|[First drafts](https://github.com/j4502-fs18/class/wiki/Assignment-%239:-First-Drafts)|
+|9|Oct. 18|Present First Drafts||
 |10|Oct. 23|Intro to Flexbox||
 |10|Oct. 25|Advanced Flexbox|[Flexbox assignment](https://github.com/j4502-fs18/class/wiki/Assignment-%2310:-Flexbox)|
 |11|Oct. 30|CSS Grid and CSS media queries||
