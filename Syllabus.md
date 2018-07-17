@@ -50,7 +50,7 @@ We'll be using Slack to facilitate communication about the class, but important 
 |4|Sept. 11|Color and Contrast||
 |4|Sept. 13|Typography|[Type and color assignment](https://github.com/j4502-fs18/class/wiki/Assignment-%235:-Type-and-color)|
 |5|Sept. 18|Creative Brief||
-|5|Sept. 20| Creative Brief|Creative Brief](https://github.com/J4502-fs18/class/wiki/Assignment-%236:-Creative-Brief-and-Style-Guide)|
+|5|Sept. 20| Creative Brief|[Creative Brief](https://github.com/J4502-fs18/class/wiki/Assignment-%236:-Creative-Brief-and-Style-Guide)|
 |6|Sept. 25|Mobile Considerations|[Creative Brief](https://github.com/J4502-fs18/class/wiki/Assignment-%236:-Creative-Brief-and-Style-Guide)|
 |6|Sept. 27|Designing for Crisis||
 |7|Oct. 2|Storyboarding and Planning||
