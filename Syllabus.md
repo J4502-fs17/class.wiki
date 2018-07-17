@@ -53,7 +53,7 @@ We'll be using Slack to facilitate communication about the class, but important 
 |5|Sept. 18|Creative Brief||
 |5|Sept. 20|Storyboarding and Planning|[Creative Brief](https://github.com/J4502-fs18/class/wiki/Assignment-%236:-Creative-Brief-and-Style-Guide)|
 |6|Sept. 25|Usability and Accessibility||
-|6|Sept. 27| ||
+|6|Sept. 27| |Usability Study[https://github.com/J4502-FS18/class/wiki/Assignment-%238:-Usability-Study]|
 |7|Oct. 2| ||
 |7|Oct. 4|Workday for storyboards and mockups|[Storyboards and mockups](https://github.com/J4502-fs18/class/wiki/Assignment-%237:-Storyboards-and-Mockups)|
 |8|Oct. 9|Workday for first drafts||
