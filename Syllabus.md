@@ -42,18 +42,19 @@ We'll be using Slack to facilitate communication about the class, but important 
 
 |Week|Class Dates|Topic|Due|
 |---|---|---|---|
-|1|Aug. 21 and 23|Intro to course, review syllabus and go over course expectations and design examples.|[Join Slack and Github](https://github.com/j4502-fs18/class/wiki/Assignment-%231:-Join-Slack-and-Github)|
-|2|Aug. 28|Introduction to HTML||
+|1|Aug. 21|Intro to course, review syllabus and go over course expectations and design examples.||
+|1|Aug. 23|Introduce semester projects, introduce HTML.|[Join Slack and Github](https://github.com/j4502-fs18/class/wiki/Assignment-%231:-Join-Slack-and-Github)|
+|2|Aug. 28|Continue HTML||
 |2|Aug. 30|Github and Atom; build your first website|[First site](https://github.com/j4502-fs18/class/wiki/Assignment-%232:-Build-Your-First-Website) [Meet with group](https://github.com/J4502-fs18/class/wiki/Assignment-%233:-Meet-with-group,-create-channel)|
 |3|Sept. 4|CSS||
 |3|Sept. 6|CSS|[HTML and CSS Quiz](https://github.com/J4502-fs18/class/wiki/Assignment-%234:-HTML-and-CSS-quiz)|
 |4|Sept. 11|Color and Contrast||
 |4|Sept. 13|Typography|[Type and color assignment](https://github.com/j4502-fs18/class/wiki/Assignment-%235:-Type-and-color)|
 |5|Sept. 18|Creative Brief||
-|5|Sept. 20| Creative Brief|[Creative Brief](https://github.com/J4502-fs18/class/wiki/Assignment-%236:-Creative-Brief-and-Style-Guide)|
-|6|Sept. 25|Mobile Considerations||
-|6|Sept. 27|Designing for Crisis||
-|7|Oct. 2|Storyboarding and Planning||
+|5|Sept. 20|Storyboarding and Planning|[Creative Brief](https://github.com/J4502-fs18/class/wiki/Assignment-%236:-Creative-Brief-and-Style-Guide)|
+|6|Sept. 25|Usability and Accessibility||
+|6|Sept. 27| ||
+|7|Oct. 2| ||
 |7|Oct. 4|Workday for storyboards and mockups|[Storyboards and mockups](https://github.com/J4502-fs18/class/wiki/Assignment-%237:-Storyboards-and-Mockups)|
 |8|Oct. 9|Workday for first drafts||
 |8|Oct. 11|Present first drafts|[First drafts](https://github.com/j4502-fs18/class/wiki/Assignment-%239:-First-Drafts)|
