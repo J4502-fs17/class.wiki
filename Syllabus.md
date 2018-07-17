@@ -1,10 +1,10 @@
 ## Welcome to J4502!
 
-For a printable version of this syllabus, [click here](https://gitprint.com/j4502-fs17/class/wiki/Syllabus). 
+For a printable version of this syllabus, [click here](https://gitprint.com/j4502-fs18/class/wiki/Syllabus). 
 
 #### Meeting Times
 
-Section 1: 2-3:15 p.m. Monday/Wednesday, 110 Lee Hills Hall
+Section 1: 9:30-10:45 a.m. Tuesday/Thursday, 45 Walter Williams Hall 
 
 Section 2: 12:30-1:45 p.m. Tuesday/Thursday, 45 Walter Williams Hall 
 
@@ -36,44 +36,43 @@ Class participation is **required** in this course. You are expected to give **c
 
 ### Communication
 
-We'll be using Slack to facilitate communication about the class, but important announcements will also be posted via email as well as on our [class Slack channel](https://j4502-fs17.slack.com). We'll use Canvas for grading, as neither this site nor Slack are FERPA-compliant. Any communication about absences, grades, etc. should be done with the course instructor via email.
+We'll be using Slack to facilitate communication about the class, but important announcements will also be posted via email as well as on our [class Slack channel](https://j4502-fs17.slack.com). We'll use Canvas for grading and for submitting assignments, as neither this site nor Slack are FERPA-compliant. Any communication about absences, grades, etc. should be done with the course instructors via email.
 
 ### Course schedule
 
-**Note:** Due to the solar eclipse, we will not hold class Monday, Aug. 21 (Rob's section). To get us back on schedule, Elizabeth's class will not meet on Thursday, Sept. 7; at that point we'll be teaching the same thing Monday-Tuesday and Wednesday-Thursday. 
-
 |Week|Class Dates|Topic|Due|
 |---|---|---|---|
-|1|Aug. 22/23/24|Intro to course, review syllabus and go over course expectations and design examples.|[Join Slack and Github](https://github.com/j4502-fs17/class/wiki/Assignment-%231:-Join-Slack-and-Github)|
-|2|Aug. 28/29|Introduction to HTML||
-|2|Aug. 30/31|Github and Atom; build your first website|[First site](https://github.com/j4502-fs17/class/wiki/Assignment-%232:-Build-Your-First-Website)|
-|3|Sept. 5/6|CSS; Introduce semester project options|[Meet with group](https://github.com/J4502-fs17/class/wiki/Assignment-%233:-Meet-with-group,-create-channel)|
-|4|Sept. 11/12|CSS||
-|4|Sept. 13/14|Color and Contrast|[HTML and CSS Quiz](https://github.com/J4502-fs17/class/wiki/Assignment-%234:-HTML-and-CSS-quiz)|
-|5|Sept. 18/19|Typography|[Type and color assignment](https://github.com/j4502-fs17/class/wiki/Assignment-%235:-Type-and-color)|
-|5|Sept. 20/21| Creative Brief||
-|6|Sept. 25/26|Mobile Considerations|[Creative Brief](https://github.com/J4502-fs17/class/wiki/Assignment-%236:-Creative-Brief-and-Style-Guide)|
-|6|Sept. 27/28|Designing for Crisis||
-|7|Oct. 2/3|Storyboarding and Planning||
-|7|Oct. 4/5|Workday for storyboards and mockups|[Storyboards and mockups](https://github.com/J4502-fs17/class/wiki/Assignment-%237:-Storyboards-and-Mockups)|
-|8|Oct. 9/10|Usability and Accessibility||
-|8|Oct. 11/12|HTML5|[Usability study](https://github.com/j4502-fs17/class/wiki/Assignment-%238:-Usability-Study)|
-|9|Oct. 16/17|Workday for first drafts||
-|9|Oct. 18/19|Present First Drafts|[First drafts](https://github.com/j4502-fs17/class/wiki/Assignment-%239:-First-Drafts)|
-|10|Oct. 23/24|Intro to Flexbox||
-|10|Oct. 25/26|Advanced Flexbox|[Flexbox assignment](https://github.com/j4502-fs17/class/wiki/Assignment-%2310:-Flexbox)|
-|11|Oct. 30/31|CSS Grid and CSS media queries||
-|11|Nov. 1/2|Advanced Grid|[Grid](https://github.com/J4502-fs17/class/wiki/Assignment-%2311:-Grid)|
-|12|Nov. 6/7|Javascript||
-|12|Nov. 8/9|jQuery|[Javascript and jQuery assignment](https://github.com/j4502-fs17/class/wiki/Assignment-%2312:-Javascript-and-jQuery)|
-|13|Nov. 13/14|Work day for second drafts|
-|13|Nov. 15/16|Present second drafts.|[Second drafts](https://github.com/j4502-fs17/class/wiki/Assignment-%2313:-Second-Drafts)|
-|XX|Week of Nov. 20|Thanksgiving break. No class|:poultry_leg:||
-|14|Nov. 27/28|Panel of journalists/alums||[Second draft critiques](https://github.com/j4502-fs17/class/wiki/Assignment-%2314:-Second-Draft-Critique)|
-|14|Nov. 29/30|Data, mapping, new tools from Google news|[Data, mapping assignment](https://github.com/j4502-fs17/class/wiki/Assignment-%2315:-Data-and-Mapping)|
-|15|Dec. 4/5|TBA||
-|15|Dec. 6/7|Evaluations, workday, wrapups||
-|Final|7:30-9:30 a.m., Dec. 14|Final presentations! :heart_eyes_cat: **Attendance at the final is mandatory.**|[Final assignment](https://github.com/j4502-fs17/class/wiki/Final-Project)|
+|1|Aug. 21-23|Intro to course, review syllabus and go over course expectations and design examples.|[Join Slack and Github](https://github.com/j4502-fs17/class/wiki/Assignment-%231:-Join-Slack-and-Github)|
+|2|Aug. 28|Introduction to HTML||
+|2|Aug. 30|Github and Atom; build your first website|[First site](https://github.com/j4502-fs17/class/wiki/Assignment-%232:-Build-Your-First-Website)|
+|3|Sept. 4|CSS; Introduce semester project options|[Meet with group](https://github.com/J4502-fs17/class/wiki/Assignment-%233:-Meet-with-group,-create-channel)|
+|3|Sept. 6|CSS; Introduce semester project options|[Meet with group](https://github.com/J4502-fs17/class/wiki/Assignment-%233:-Meet-with-group,-create-channel)|
+|4|Sept. 11|CSS||
+|4|Sept. 13|Color and Contrast|[HTML and CSS Quiz](https://github.com/J4502-fs17/class/wiki/Assignment-%234:-HTML-and-CSS-quiz)|
+|5|Sept. 18|Typography|[Type and color assignment](https://github.com/j4502-fs17/class/wiki/Assignment-%235:-Type-and-color)|
+|5|Sept. 20| Creative Brief||
+|6|Sept. 25|Mobile Considerations|[Creative Brief](https://github.com/J4502-fs17/class/wiki/Assignment-%236:-Creative-Brief-and-Style-Guide)|
+|6|Sept. 27|Designing for Crisis||
+|7|Oct. 2|Storyboarding and Planning||
+|7|Oct. 4|Workday for storyboards and mockups|[Storyboards and mockups](https://github.com/J4502-fs17/class/wiki/Assignment-%237:-Storyboards-and-Mockups)|
+|8|Oct. 9|Usability and Accessibility||
+|8|Oct. 11|HTML5|[Usability study](https://github.com/j4502-fs17/class/wiki/Assignment-%238:-Usability-Study)|
+|9|Oct. 16|Workday for first drafts||
+|9|Oct. 18|Present First Drafts|[First drafts](https://github.com/j4502-fs17/class/wiki/Assignment-%239:-First-Drafts)|
+|10|Oct. 23|Intro to Flexbox||
+|10|Oct. 25|Advanced Flexbox|[Flexbox assignment](https://github.com/j4502-fs17/class/wiki/Assignment-%2310:-Flexbox)|
+|11|Oct. 30|CSS Grid and CSS media queries||
+|11|Nov. 1|Advanced Grid|[Grid](https://github.com/J4502-fs17/class/wiki/Assignment-%2311:-Grid)|
+|12|Nov. 6|Javascript||
+|12|Nov. 8|jQuery|[Javascript and jQuery assignment](https://github.com/j4502-fs17/class/wiki/Assignment-%2312:-Javascript-and-jQuery)|
+|13|Nov. 13|Work day for second drafts|
+|13|Nov. 15|Present second drafts.|[Second drafts](https://github.com/j4502-fs17/class/wiki/Assignment-%2313:-Second-Drafts)|
+|XX|Week of Nov. 19|Thanksgiving break. No class|:poultry_leg:||
+|14|Nov. 27|Panel of journalists/alums||[Second draft critiques](https://github.com/j4502-fs17/class/wiki/Assignment-%2314:-Second-Draft-Critique)|
+|14|Nov. 29|Data, mapping, new tools from Google news|[Data, mapping assignment](https://github.com/j4502-fs17/class/wiki/Assignment-%2315:-Data-and-Mapping)|
+|15|Dec. 4|TBA||
+|15|Dec. 6|Evaluations, workday, wrapups||
+|Final|TBA|Final presentations! :heart_eyes_cat: **Attendance at the final is mandatory.**|[Final assignment](https://github.com/j4502-fs17/class/wiki/Final-Project)|
 
 ### Milestones and due dates
 
