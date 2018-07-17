@@ -1,12 +1,12 @@
 ## Welcome to J4502!
 
-For a printable version of this syllabus, [click here](https://gitprint.com/j4502-fs18/class/wiki/Syllabus). 
+For a printable version of this syllabus, [click here](https://gitprint.com/j4502-fs18/class/wiki/Syllabus).
 
 #### Meeting Times
 
-Section 1: 9:30-10:45 a.m. Tuesday/Thursday, 45 Walter Williams Hall 
+Section 1: 9:30-10:45 a.m. Tuesday/Thursday, 45 Walter Williams Hall
 
-Section 2: 12:30-1:45 p.m. Tuesday/Thursday, 45 Walter Williams Hall 
+Section 2: 12:30-1:45 p.m. Tuesday/Thursday, 45 Walter Williams Hall
 
 #### Instructors
 
@@ -16,7 +16,7 @@ Office: 316D Lee Hills Hall
 
 Office phone: 573-882-9951
 
-Office hours: 
+Office hours:
 
 Email: stephensec@missouri.edu
 
@@ -36,65 +36,65 @@ Class participation is **required** in this course. You are expected to give **c
 
 ### Communication
 
-We'll be using Slack to facilitate communication about the class, but important announcements will also be posted via email as well as on our [class Slack channel](https://j4502-fs17.slack.com). We'll use Canvas for grading and for submitting assignments, as neither this site nor Slack are FERPA-compliant. Any communication about absences, grades, etc. should be done with the course instructors via email.
+We'll be using Slack to facilitate communication about the class, but important announcements will also be posted via email as well as on our [class Slack channel](https://j4502-fs18.slack.com). We'll use Canvas for grading and for submitting assignments, as neither this site nor Slack are FERPA-compliant. Any communication about absences, grades, etc. should be done with the course instructors via email.
 
 ### Course schedule
 
 |Week|Class Dates|Topic|Due|
 |---|---|---|---|
-|1|Aug. 21-23|Intro to course, review syllabus and go over course expectations and design examples.|[Join Slack and Github](https://github.com/j4502-fs17/class/wiki/Assignment-%231:-Join-Slack-and-Github)|
+|1|Aug. 21-23|Intro to course, review syllabus and go over course expectations and design examples.|[Join Slack and Github](https://github.com/j4502-fs18/class/wiki/Assignment-%231:-Join-Slack-and-Github)|
 |2|Aug. 28|Introduction to HTML||
-|2|Aug. 30|Github and Atom; build your first website|[First site](https://github.com/j4502-fs17/class/wiki/Assignment-%232:-Build-Your-First-Website)|
-|3|Sept. 4|CSS; Introduce semester project options|[Meet with group](https://github.com/J4502-fs17/class/wiki/Assignment-%233:-Meet-with-group,-create-channel)|
-|3|Sept. 6|CSS; Introduce semester project options|[Meet with group](https://github.com/J4502-fs17/class/wiki/Assignment-%233:-Meet-with-group,-create-channel)|
+|2|Aug. 30|Github and Atom; build your first website|[First site](https://github.com/j4502-fs18/class/wiki/Assignment-%232:-Build-Your-First-Website)|
+|3|Sept. 4|CSS; Introduce semester project options|[Meet with group](https://github.com/J4502-fs18/class/wiki/Assignment-%233:-Meet-with-group,-create-channel)|
+|3|Sept. 6|CSS; Introduce semester project options|[Meet with group](https://github.com/J4502-fs18/class/wiki/Assignment-%233:-Meet-with-group,-create-channel)|
 |4|Sept. 11|CSS||
-|4|Sept. 13|Color and Contrast|[HTML and CSS Quiz](https://github.com/J4502-fs17/class/wiki/Assignment-%234:-HTML-and-CSS-quiz)|
-|5|Sept. 18|Typography|[Type and color assignment](https://github.com/j4502-fs17/class/wiki/Assignment-%235:-Type-and-color)|
+|4|Sept. 13|Color and Contrast|[HTML and CSS Quiz](https://github.com/J4502-fs18/class/wiki/Assignment-%234:-HTML-and-CSS-quiz)|
+|5|Sept. 18|Typography|[Type and color assignment](https://github.com/j4502-fs18/class/wiki/Assignment-%235:-Type-and-color)|
 |5|Sept. 20| Creative Brief||
-|6|Sept. 25|Mobile Considerations|[Creative Brief](https://github.com/J4502-fs17/class/wiki/Assignment-%236:-Creative-Brief-and-Style-Guide)|
+|6|Sept. 25|Mobile Considerations|[Creative Brief](https://github.com/J4502-fs18/class/wiki/Assignment-%236:-Creative-Brief-and-Style-Guide)|
 |6|Sept. 27|Designing for Crisis||
 |7|Oct. 2|Storyboarding and Planning||
-|7|Oct. 4|Workday for storyboards and mockups|[Storyboards and mockups](https://github.com/J4502-fs17/class/wiki/Assignment-%237:-Storyboards-and-Mockups)|
+|7|Oct. 4|Workday for storyboards and mockups|[Storyboards and mockups](https://github.com/J4502-fs18/class/wiki/Assignment-%237:-Storyboards-and-Mockups)|
 |8|Oct. 9|Usability and Accessibility||
-|8|Oct. 11|HTML5|[Usability study](https://github.com/j4502-fs17/class/wiki/Assignment-%238:-Usability-Study)|
+|8|Oct. 11|HTML5|[Usability study](https://github.com/j4502-fs18/class/wiki/Assignment-%238:-Usability-Study)|
 |9|Oct. 16|Workday for first drafts||
-|9|Oct. 18|Present First Drafts|[First drafts](https://github.com/j4502-fs17/class/wiki/Assignment-%239:-First-Drafts)|
+|9|Oct. 18|Present First Drafts|[First drafts](https://github.com/j4502-fs18/class/wiki/Assignment-%239:-First-Drafts)|
 |10|Oct. 23|Intro to Flexbox||
-|10|Oct. 25|Advanced Flexbox|[Flexbox assignment](https://github.com/j4502-fs17/class/wiki/Assignment-%2310:-Flexbox)|
+|10|Oct. 25|Advanced Flexbox|[Flexbox assignment](https://github.com/j4502-fs18/class/wiki/Assignment-%2310:-Flexbox)|
 |11|Oct. 30|CSS Grid and CSS media queries||
-|11|Nov. 1|Advanced Grid|[Grid](https://github.com/J4502-fs17/class/wiki/Assignment-%2311:-Grid)|
+|11|Nov. 1|Advanced Grid|[Grid](https://github.com/J4502-fs18/class/wiki/Assignment-%2311:-Grid)|
 |12|Nov. 6|Javascript||
-|12|Nov. 8|jQuery|[Javascript and jQuery assignment](https://github.com/j4502-fs17/class/wiki/Assignment-%2312:-Javascript-and-jQuery)|
+|12|Nov. 8|jQuery|[Javascript and jQuery assignment](https://github.com/j4502-fs18/class/wiki/Assignment-%2312:-Javascript-and-jQuery)|
 |13|Nov. 13|Work day for second drafts|
-|13|Nov. 15|Present second drafts.|[Second drafts](https://github.com/j4502-fs17/class/wiki/Assignment-%2313:-Second-Drafts)|
+|13|Nov. 15|Present second drafts.|[Second drafts](https://github.com/j4502-fs18/class/wiki/Assignment-%2313:-Second-Drafts)|
 |XX|Week of Nov. 19|Thanksgiving break. No class|:poultry_leg:||
-|14|Nov. 27|Panel of journalists/alums||[Second draft critiques](https://github.com/j4502-fs17/class/wiki/Assignment-%2314:-Second-Draft-Critique)|
-|14|Nov. 29|Data, mapping, new tools from Google news|[Data, mapping assignment](https://github.com/j4502-fs17/class/wiki/Assignment-%2315:-Data-and-Mapping)|
+|14|Nov. 27|Panel of journalists/alums||[Second draft critiques](https://github.com/j4502-fs18/class/wiki/Assignment-%2314:-Second-Draft-Critique)|
+|14|Nov. 29|Data, mapping, new tools from Google news|[Data, mapping assignment](https://github.com/j4502-fs18/class/wiki/Assignment-%2315:-Data-and-Mapping)|
 |15|Dec. 4|TBA||
 |15|Dec. 6|Evaluations, workday, wrapups||
-|Final|TBA|Final presentations! :heart_eyes_cat: **Attendance at the final is mandatory.**|[Final assignment](https://github.com/j4502-fs17/class/wiki/Final-Project)|
+|Final|TBA|Final presentations! :heart_eyes_cat: **Attendance at the final is mandatory.**|[Final assignment](https://github.com/j4502-fs18/class/wiki/Final-Project)|
 
 ### Milestones and due dates
 
 |--Date--|Assignment Due by 5 p.m. (Central)|Points|
 |--------|--------------------------------------|------|
-|Aug. 25|[A1: Slack and Github](https://github.com/J4502-fs17/class/wiki/Assignment-%231:-Join-Slack-and-Github)|10|
-|Sept. 1|[A2: Your first site](https://github.com/J4502-fs17/class/wiki/Assignment-%232:-Build-Your-First-Website)|25|
-|Sept. 10|[A3: Meet with group, create group channel](https://github.com/J4502-fs17/class/wiki/Assignment-%233:-Meet-with-group,-create-channel)|10|
-|Sept. 13/14|[A4: HTML and CSS quiz](https://github.com/J4502-fs17/class/wiki/Assignment-%234:-HTML-and-CSS-quiz)|25|
-|Sept. 20|[A5: Styles, type and color](https://github.com/J4502-fs17/class/wiki/Assignment-%235:-Type-and-color)|50|
-|Sept. 25|[A6: Creative brief and style guide](https://github.com/J4502-fs17/class/wiki/Assignment-%236:-Creative-Brief-and-Style-Guide)|50|
-|Oct. 5|[A7: Storyboards and Mockups](https://github.com/J4502-fs17/class/wiki/Assignment-%237:-Storyboards-and-Mockups)|75|
-|Oct. 13|[A8: Usability study](https://github.com/J4502-fs17/class/wiki/Assignment-%238:-Usability-Study)|100|
-|Oct. 18|[A9: First Drafts](https://github.com/J4502-fs17/class/wiki/Assignment-%239:-First-Drafts)|75|
-|Oct. 27|[A10: Flexbox](https://github.com/J4502-fs17/class/wiki/Assignment-%2310:-Flexbox) |50|
-|Nov. 3|[A11: Grid](https://github.com/J4502-fs17/class/wiki/Assignment-%2311:-Grid)|50|
-|Nov. 10|[A12: Javascript](https://github.com/J4502-fs17/class/wiki/Assignment-%2312:-Javascript-and-jQuery)|20|
-|Nov. 15|[A13: Second Drafts](https://github.com/J4502-fs17/class/wiki/Assignment-%2313:-Second-Drafts)|75|
-|Nov. 20|[A14: Second Draft Critiques](https://github.com/j4502-fs17/class/wiki/Assignment-%2314:-Second-Draft-Critique)|25|
-|Dec. 1|[A15: Data and Mapping](https://github.com/J4502-fs17/class/wiki/Assignment-%2315:-Data-and-Mapping)|10|
-|Dec. 14|[A16: Final Project Presentation](https://github.com/J4502-fs17/class/wiki/Final-Project)|250|
-|Dec. 14|[Participation](https://github.com/J4502-fs17/class/wiki/Assignment-%230:-Participation)|100|
+|Aug. 25|[A1: Slack and Github](https://github.com/J4502-fs18/class/wiki/Assignment-%231:-Join-Slack-and-Github)|10|
+|Sept. 1|[A2: Your first site](https://github.com/J4502-fs18/class/wiki/Assignment-%232:-Build-Your-First-Website)|25|
+|Sept. 10|[A3: Meet with group, create group channel](https://github.com/J4502-fs18/class/wiki/Assignment-%233:-Meet-with-group,-create-channel)|10|
+|Sept. 13/14|[A4: HTML and CSS quiz](https://github.com/J4502-fs18/class/wiki/Assignment-%234:-HTML-and-CSS-quiz)|25|
+|Sept. 20|[A5: Styles, type and color](https://github.com/J4502-fs18/class/wiki/Assignment-%235:-Type-and-color)|50|
+|Sept. 25|[A6: Creative brief and style guide](https://github.com/J4502-fs18/class/wiki/Assignment-%236:-Creative-Brief-and-Style-Guide)|50|
+|Oct. 5|[A7: Storyboards and Mockups](https://github.com/J4502-fs18/class/wiki/Assignment-%237:-Storyboards-and-Mockups)|75|
+|Oct. 13|[A8: Usability study](https://github.com/J4502-fs18/class/wiki/Assignment-%238:-Usability-Study)|100|
+|Oct. 18|[A9: First Drafts](https://github.com/J4502-fs18/class/wiki/Assignment-%239:-First-Drafts)|75|
+|Oct. 27|[A10: Flexbox](https://github.com/J4502-fs18/class/wiki/Assignment-%2310:-Flexbox) |50|
+|Nov. 3|[A11: Grid](https://github.com/J4502-fs18/class/wiki/Assignment-%2311:-Grid)|50|
+|Nov. 10|[A12: Javascript](https://github.com/J4502-fs18/class/wiki/Assignment-%2312:-Javascript-and-jQuery)|20|
+|Nov. 15|[A13: Second Drafts](https://github.com/J4502-fs18/class/wiki/Assignment-%2313:-Second-Drafts)|75|
+|Nov. 20|[A14: Second Draft Critiques](https://github.com/j4502-fs18/class/wiki/Assignment-%2314:-Second-Draft-Critique)|25|
+|Dec. 1|[A15: Data and Mapping](https://github.com/J4502-fs18/class/wiki/Assignment-%2315:-Data-and-Mapping)|10|
+|Dec. 14|[A16: Final Project Presentation](https://github.com/J4502-fs18/class/wiki/Final-Project)|250|
+|Dec. 14|[Participation](https://github.com/J4502-fs18/class/wiki/Assignment-%230:-Participation)|100|
 
 ### Grade breakdown
 
