@@ -112,7 +112,6 @@ We'll be using Slack to facilitate communication about the class, but important 
 **Required**
 - Course tracks on [CodeAcademy](https://www.codecademy.com)
 - [How to Code in HTML5 and CSS3](http://howtocodeinhtml.com)
-- [Resilient Web Design](https://resilientwebdesign.com)
 
 #### Attendance
 Attendance is required. You are allowed to miss 2 class periods before it starts affecting your grade. But be warned, we will *not* take time to re-explain course material outside of class (legitimate excuses aside). [You can read more about the attendance/participation requirements here.](https://github.com/J4502-fs16/class/wiki/Assignment-%230:-Participation)
